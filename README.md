@@ -1,10 +1,10 @@
 # MacGuardian AI — Official Releases & Homebrew Tap
 
-**100% Native Swift & SwiftUI Menu Bar System Monitor, Self-Learning Optimizer, Wi-Fi Hotspot Shield & Live AI-Attack Defense for Apple Silicon Macs (`macOS 14+`, `< 25 MB RAM`, Zero Third-Party Dependencies).**
+**100% Native Swift & SwiftUI Menu Bar System Monitor, Self-Learning Optimizer, Wi-Fi Hotspot Shield & Live AI-Attack Defense for Apple Silicon Macs (`macOS 14+`, `< 25 MB RAM`, Zero Third-Party Dependencies, Native in 8 Languages: `EN, DE, JA, ES, FR, 简体中文, PT, 한국어`).**
 
 - **Website, Interactive Live Preview & Pro Checkout (`29 €` / `30 USDC` Lifetime):** [https://macguardian.baseguard402.xyz](https://macguardian.baseguard402.xyz)
-- **Latest Release:** [`v1.1.1` (`MacGuardian-AI-1.1.1-macOS-arm64.zip`)](https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/tag/v1.1.1)
-- **SHA-256 (`v1.1.1`):** `7c117d355e1e4f6a8ba6dca5c324921fac03a64a22f0e83e921160269edc34f6`
+- **Latest Release:** [`v1.2.0` (`MacGuardian-AI-1.2.0-macOS-arm64.zip`)](https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/tag/v1.2.0)
+- **SHA-256 (`v1.2.0`):** `0bb6746e38df0dde609082b7ec09fc0f12c866153d4c01b345f80369021f4427`
 
 ---
 
@@ -30,7 +30,7 @@ brew upgrade --cask macguardian-ai
    - **MCP & Agent Config Poisoning Scanner:** Audits Claude Desktop, Cursor, and Windsurf MCP JSON configs for hidden Unicode Tag prompt-smuggling (`U+E0001..U+E007F`), BiDi overrides, and shell backdoors targeting `~/.ssh` or `.env`.
    - **100% In-RAM ClickFix & Prompt-Injection Guard:** Inspects `NSPasteboard` changes purely in local RAM (0 bytes ever leave your Mac) for obfuscated `base64 -d | zsh` droppers and fake `osascript` password stealers.
    - **Persistent Attack Log (`attack_log.json`):** Deduplicated timeline with source process/path, mitigation status, and 1-click JSON forensics export.
-3. **Self-Learning Workload Profile & Zero-Telemetry Live Threat-Feed (`v1.1.1`):**
+3. **Self-Learning Workload Profile & Zero-Telemetry Live Threat-Feed (`v1.2.0`):**
    - Learns your personal Apple Silicon CPU/Wattage baseline (AC vs. Battery via EMA), prioritizes your favorite 1-click optimizations automatically, and remembers trusted Wi-Fi environments locally.
    - Syncs new ClickFix, MCP-poisoning, and exposed AI-port signatures via a static, zero-telemetry feed (`/api/v1/macguardian/threat-feed`) so defenses stay current without manual reinstalls.
 4. **Travel Hotspot Shield:**
@@ -43,9 +43,9 @@ brew upgrade --cask macguardian-ai
 ## Manual Download & Checksum Verification
 
 ```bash
-curl -LO https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/v1.1.1/MacGuardian-AI-1.1.1-macOS-arm64.zip
-shasum -a 256 MacGuardian-AI-1.1.1-macOS-arm64.zip
-# Expected: 7c117d355e1e4f6a8ba6dca5c324921fac03a64a22f0e83e921160269edc34f6
+curl -LO https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/v1.2.0/MacGuardian-AI-1.2.0-macOS-arm64.zip
+shasum -a 256 MacGuardian-AI-1.2.0-macOS-arm64.zip
+# Expected: 0bb6746e38df0dde609082b7ec09fc0f12c866153d4c01b345f80369021f4427
 ```
 
 ## Issues & Feedback
