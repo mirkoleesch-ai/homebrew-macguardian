@@ -1,6 +1,6 @@
 # MacGuardian AI — Official Releases & Homebrew Tap
 
-**100% Native Swift & SwiftUI Menu Bar System Monitor, Self-Learning Optimizer, Wi-Fi Hotspot Shield & Live AI-Attack Defense for Apple Silicon Macs (`macOS 14+`, `< 25 MB RAM`, Zero Third-Party Dependencies, Native in 8 Languages: `EN, DE, JA, ES, FR, 简体中文, PT, 한국어`).**
+**100% Native Swift & SwiftUI Menu Bar System Monitor, Self-Learning Optimizer, Wi-Fi Hotspot Shield & Live AI-Attack Defense for All Apple Silicon Macs — MacBook Air to M4 Max Mac Studio (`macOS 14+`, Feather-Light 1.4 MB Binary, Zero Third-Party Dependencies, Native in 8 Languages: `EN, DE, JA, ES, FR, 简体中文, PT, 한국어`).**
 
 ![MacGuardian AI v1.2.0 — Live ClickFix & Invisible Unicode U+E0001 MCP Attack Interception in RAM](assets/attack-demo.gif)
 

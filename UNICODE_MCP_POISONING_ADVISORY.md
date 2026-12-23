@@ -91,8 +91,8 @@ Add the stateless `macguardian-ai` MCP server to Cursor, Claude Desktop, or Clau
 }
 ```
 
-### B. Continuous 24/7 Local macOS Menu Bar Guard (`MacGuardian AI v1.2.0`)
-For zero-cloud, 100% in-RAM continuous monitoring on Apple Silicon (`< 25 MB RAM`, ~2% CPU, zero third-party dependencies, no `sudo` root daemon):
+### B. Continuous 24/7 Local macOS Menu Bar Guard (`MacGuardian AI v1.2.1`)
+For zero-cloud, 100% in-RAM continuous monitoring across all Apple Silicon Macs (feather-light 1.4 MB native binary, ~2% CPU, zero third-party dependencies, no `sudo` root daemon):
 
 ```bash
 brew install --cask mirkoleesch-ai/macguardian/macguardian-ai
