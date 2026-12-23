@@ -2,6 +2,10 @@
 
 **100% Native Swift & SwiftUI Menu Bar System Monitor, Self-Learning Optimizer, Wi-Fi Hotspot Shield & Live AI-Attack Defense for Apple Silicon Macs (`macOS 14+`, `< 25 MB RAM`, Zero Third-Party Dependencies, Native in 8 Languages: `EN, DE, JA, ES, FR, 简体中文, PT, 한국어`).**
 
+![MacGuardian AI v1.2.0 — Live ClickFix & Invisible Unicode U+E0001 MCP Attack Interception in RAM](assets/attack-demo.gif)
+
+- **🔥 LIVE on Product Hunt Today:** [Support MacGuardian AI & Leave Feedback on Product Hunt ↗](https://www.producthunt.com/products/macguardian-ai?launch=macguardian-ai)
+- **🔍 Free Client-Side MCP / Unicode (`U+E0001`) Browser Scanner (0 Bytes Uploaded):** [https://macguardian.baseguard402.xyz/#free-scanner](https://macguardian.baseguard402.xyz/#free-scanner)
 - **Website, Interactive Live Preview & Pro Checkout (`29 €` / `30 USDC` Lifetime):** [https://macguardian.baseguard402.xyz](https://macguardian.baseguard402.xyz)
 - **Latest Release:** [`v1.2.0` (`MacGuardian-AI-1.2.0-macOS-arm64.zip`)](https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/tag/v1.2.0)
 - **SHA-256 (`v1.2.0`):** `0bb6746e38df0dde609082b7ec09fc0f12c866153d4c01b345f80369021f4427`
