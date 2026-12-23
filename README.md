@@ -4,6 +4,10 @@
 
 ![MacGuardian AI v1.2.0 — Live ClickFix & Invisible Unicode U+E0001 MCP Attack Interception in RAM](assets/attack-demo.gif)
 
+| AI Defense Shield & Attack Log | Apple Silicon Telemetry & Ollama/MLX Tuning |
+| :---: | :---: |
+| ![AI Defense Shield & Attack Log](screenshots/screenshot-protection.png) | ![Apple Silicon Telemetry & Ollama/MLX Tuning](screenshots/screenshot-system-power.png) |
+
 - **🔥 LIVE on Product Hunt Today:** [Support MacGuardian AI & Leave Feedback on Product Hunt ↗](https://www.producthunt.com/products/macguardian-ai?launch=macguardian-ai)
 - **🔌 Free Remote MCP Security Connector (`scan_mcp_config`):** `https://macguardian.baseguard402.xyz/mcp`
 - **📖 Security Advisory (Invisible `U+E0001` MCP Tag Smuggling & ClickFix):** [UNICODE_MCP_POISONING_ADVISORY.md](UNICODE_MCP_POISONING_ADVISORY.md)
