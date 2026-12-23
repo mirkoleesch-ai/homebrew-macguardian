@@ -5,6 +5,8 @@
 ![MacGuardian AI v1.2.0 — Live ClickFix & Invisible Unicode U+E0001 MCP Attack Interception in RAM](assets/attack-demo.gif)
 
 - **🔥 LIVE on Product Hunt Today:** [Support MacGuardian AI & Leave Feedback on Product Hunt ↗](https://www.producthunt.com/products/macguardian-ai?launch=macguardian-ai)
+- **🔌 Free Remote MCP Security Connector (`scan_mcp_config`):** `https://macguardian.baseguard402.xyz/mcp`
+- **📖 Security Advisory (Invisible `U+E0001` MCP Tag Smuggling & ClickFix):** [UNICODE_MCP_POISONING_ADVISORY.md](UNICODE_MCP_POISONING_ADVISORY.md)
 - **🔍 Free Client-Side MCP / Unicode (`U+E0001`) Browser Scanner (0 Bytes Uploaded):** [https://macguardian.baseguard402.xyz/#free-scanner](https://macguardian.baseguard402.xyz/#free-scanner)
 - **Website, Interactive Live Preview & Pro Checkout (`29 €` / `30 USDC` Lifetime):** [https://macguardian.baseguard402.xyz](https://macguardian.baseguard402.xyz)
 - **Latest Release:** [`v1.2.0` (`MacGuardian-AI-1.2.0-macOS-arm64.zip`)](https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/tag/v1.2.0)
