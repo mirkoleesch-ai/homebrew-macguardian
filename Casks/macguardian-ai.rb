@@ -4,7 +4,7 @@ cask "macguardian-ai" do
 
   url "https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/v#{version}/MacGuardian-AI-#{version}-macOS-arm64.zip"
   name "MacGuardian AI"
-  desc "Native Swift menu bar telemetry, Wi-Fi hotspot shield, and local AI/MCP attack defense"
+  desc "Native Swift menu bar telemetry, self-learning optimizer, and live AI/MCP attack shield"
   homepage "https://macguardian.baseguard402.xyz/"
 
   depends_on macos: ">= :sonoma"
