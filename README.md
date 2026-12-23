@@ -14,7 +14,7 @@
 - **🔍 Free Client-Side MCP / Unicode (`U+E0001`) Browser Scanner (0 Bytes Uploaded):** [https://macguardian.baseguard402.xyz/#free-scanner](https://macguardian.baseguard402.xyz/#free-scanner)
 - **Website, Interactive Live Preview & Pro Checkout (`29 €` / `30 USDC` Lifetime):** [https://macguardian.baseguard402.xyz](https://macguardian.baseguard402.xyz)
 - **Latest Release:** [`v1.2.2` (`MacGuardian-AI-1.2.2-macOS-arm64.zip`)](https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/tag/v1.2.2)
-- **SHA-256 (`v1.2.2`):** `cff12736eca49ea0690ef0fba395523688937192d92fe7167f4316c1b67cd2ae`
+- **SHA-256 (`v1.2.2`):** `c5ab56f163cad93c34eefdf11cacb0d05edab09fb2f81176d9c9892c3cfebdc1`
 
 ---
 
@@ -55,7 +55,7 @@ brew upgrade --cask macguardian-ai
 ```bash
 curl -LO https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/v1.2.2/MacGuardian-AI-1.2.2-macOS-arm64.zip
 shasum -a 256 MacGuardian-AI-1.2.2-macOS-arm64.zip
-# Expected: cff12736eca49ea0690ef0fba395523688937192d92fe7167f4316c1b67cd2ae
+# Expected: c5ab56f163cad93c34eefdf11cacb0d05edab09fb2f81176d9c9892c3cfebdc1
 ```
 
 ## Issues & Feedback
