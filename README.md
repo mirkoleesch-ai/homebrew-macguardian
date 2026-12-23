@@ -13,8 +13,8 @@
 - **📖 Security Advisory (Invisible `U+E0001` MCP Tag Smuggling & ClickFix):** [UNICODE_MCP_POISONING_ADVISORY.md](UNICODE_MCP_POISONING_ADVISORY.md)
 - **🔍 Free Client-Side MCP / Unicode (`U+E0001`) Browser Scanner (0 Bytes Uploaded):** [https://macguardian.baseguard402.xyz/#free-scanner](https://macguardian.baseguard402.xyz/#free-scanner)
 - **Website, Interactive Live Preview & Pro Checkout (`29 €` / `30 USDC` Lifetime):** [https://macguardian.baseguard402.xyz](https://macguardian.baseguard402.xyz)
-- **Latest Release:** [`v1.2.0` (`MacGuardian-AI-1.2.0-macOS-arm64.zip`)](https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/tag/v1.2.0)
-- **SHA-256 (`v1.2.0`):** `0bb6746e38df0dde609082b7ec09fc0f12c866153d4c01b345f80369021f4427`
+- **Latest Release:** [`v1.2.1` (`MacGuardian-AI-1.2.1-macOS-arm64.zip`)](https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/tag/v1.2.1)
+- **SHA-256 (`v1.2.1`):** `bd2ffb33f64e6b2c997c6698a359b21b9bee20f6b001defaa3b3df6a732d3e1a`
 
 ---
 
@@ -40,22 +40,22 @@ brew upgrade --cask macguardian-ai
    - **MCP & Agent Config Poisoning Scanner:** Audits Claude Desktop, Cursor, and Windsurf MCP JSON configs for hidden Unicode Tag prompt-smuggling (`U+E0001..U+E007F`), BiDi overrides, and shell backdoors targeting `~/.ssh` or `.env`.
    - **100% In-RAM ClickFix & Prompt-Injection Guard:** Inspects `NSPasteboard` changes purely in local RAM (0 bytes ever leave your Mac) for obfuscated `base64 -d | zsh` droppers and fake `osascript` password stealers.
    - **Persistent Attack Log (`attack_log.json`):** Deduplicated timeline with source process/path, mitigation status, and 1-click JSON forensics export.
-3. **Self-Learning Workload Profile & Zero-Telemetry Live Threat-Feed (`v1.2.0`):**
+3. **Self-Learning Workload Profile & Zero-Telemetry Live Threat-Feed (`v1.2.1`):**
    - Learns your personal Apple Silicon CPU/Wattage baseline (AC vs. Battery via EMA), prioritizes your favorite 1-click optimizations automatically, and remembers trusted Wi-Fi environments locally.
    - Syncs new ClickFix, MCP-poisoning, and exposed AI-port signatures via a static, zero-telemetry feed (`/api/v1/macguardian/threat-feed`) so defenses stay current without manual reinstalls.
 4. **Travel Hotspot Shield:**
    Ranks nearby Wi-Fi networks when away from your Home SSID (never auto-connects), checks for Evil-Twin APs, ARP spoofing, and DNS hijacking, and engages macOS Firewall + Stealth Mode.
 5. **Offline Ed25519 Licensing (Zero Telemetry, No Subscription):**
-   Core telemetry, manual security audits, local Ollama/MLX advisor, and a 14-day full Pro trial are **free forever** (no account). Lifetime Pro keys (`MGPRO-…`, **29 € via Apple Pay / Card / SEPA** or **30 USDC on Base**) are verified offline in `< 1 ms` using Apple `CryptoKit`.
+   Core telemetry, manual security audits, local Ollama/MLX advisor, and a 5-day full Pro trial are **free forever** (no account). Lifetime Pro keys (`MGPRO-…`, **29 € via Apple Pay / Card / SEPA** or **30 USDC on Base**) are verified offline in `< 1 ms` using Apple `CryptoKit`.
 
 ---
 
 ## Manual Download & Checksum Verification
 
 ```bash
-curl -LO https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/v1.2.0/MacGuardian-AI-1.2.0-macOS-arm64.zip
-shasum -a 256 MacGuardian-AI-1.2.0-macOS-arm64.zip
-# Expected: 0bb6746e38df0dde609082b7ec09fc0f12c866153d4c01b345f80369021f4427
+curl -LO https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/v1.2.1/MacGuardian-AI-1.2.1-macOS-arm64.zip
+shasum -a 256 MacGuardian-AI-1.2.1-macOS-arm64.zip
+# Expected: bd2ffb33f64e6b2c997c6698a359b21b9bee20f6b001defaa3b3df6a732d3e1a
 ```
 
 ## Issues & Feedback
