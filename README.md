@@ -22,6 +22,8 @@
 
 ```bash
 brew install --cask mirkoleesch-ai/macguardian/macguardian-ai
+# Sister app — DiskSlim AI v1.2.1 (Ollama/HF Model Diet, Xcode & Safe Browser Cache Cleaner + File Recovery):
+brew install --cask mirkoleesch-ai/macguardian/diskslim-ai
 ```
 
 To upgrade later:
@@ -57,6 +59,14 @@ curl -LO https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/downloa
 shasum -a 256 MacGuardian-AI-1.2.2-macOS-arm64.zip
 # Expected: c5ab56f163cad93c34eefdf11cacb0d05edab09fb2f81176d9c9892c3cfebdc1
 ```
+
+## Sister Utility in This Tap: DiskSlim AI (`v1.2.1`)
+
+- **Website, 5-Day Free Trial & Lifetime Pro (`19 €` Cleaner / `34 €` Pro+ Recovery / `49 €` 2-App Mac Power-Suite for 3 Macs):** [https://macguardian.baseguard402.xyz/diskslim](https://macguardian.baseguard402.xyz/diskslim)
+- **Install:** `brew install --cask mirkoleesch-ai/macguardian/diskslim-ai`
+- **Features:** Safely prunes orphaned `~/.ollama/models/blobs` & HuggingFace layers while keeping active manifests untouched, clears browser caches without losing login cookies, pre-screens external USB/SSD drives with MacGuardian AI, and recovers deleted/corrupted `JPEG`/`PNG`/`PDF` streams via Magic-Bytes (`100% Trash-safe`, never `rm -rf`).
+
+---
 
 ## Issues & Feedback
 
