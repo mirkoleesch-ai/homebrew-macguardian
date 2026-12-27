@@ -1,5 +1,9 @@
 # MacGuardian AI — Official Releases & Homebrew Tap
 
+<p align="left">
+  <img src="assets/macguardian-logo.png" alt="MacGuardian AI Logo" width="88" height="88" />
+</p>
+
 **100% Native Swift & SwiftUI Menu Bar System Monitor, Self-Learning Optimizer, Wi-Fi Hotspot Shield & Live AI-Attack Defense for All Apple Silicon Macs — MacBook Air to M4 Max Mac Studio (`macOS 14+`, Feather-Light 1.4 MB Binary, Zero Third-Party Dependencies, Native in 8 Languages: `EN, DE, JA, ES, FR, 简体中文, PT, 한국어`).**
 
 ![MacGuardian AI v1.2.0 — Live ClickFix & Invisible Unicode U+E0001 MCP Attack Interception in RAM](assets/attack-demo.gif)
@@ -13,8 +17,8 @@
 - **📖 Security Advisory (Invisible `U+E0001` MCP Tag Smuggling & ClickFix):** [UNICODE_MCP_POISONING_ADVISORY.md](UNICODE_MCP_POISONING_ADVISORY.md)
 - **🔍 Free Client-Side MCP / Unicode (`U+E0001`) Browser Scanner (0 Bytes Uploaded):** [https://macguardian.baseguard402.xyz/#free-scanner](https://macguardian.baseguard402.xyz/#free-scanner)
 - **Website, Interactive Live Preview & Pro Checkout (`29 €` / `30 USDC` Lifetime):** [https://macguardian.baseguard402.xyz](https://macguardian.baseguard402.xyz)
-- **Latest Release:** [`v1.2.4` (`MacGuardian-AI-1.2.4-macOS-arm64.zip`)](https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/tag/v1.2.4)
-- **SHA-256 (`v1.2.4`):** `1519a3133bc21ed99cead352a8bed663c60b1294a985c1e8bcf8d16cee3b3475`
+- **Latest Release:** [`v1.2.5` (`MacGuardian-AI-1.2.5-macOS-arm64.zip`)](https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/tag/v1.2.5)
+- **SHA-256 (`v1.2.5`):** `37c764c61decafc2506ed9dde1c855ada97441ea43f799cb59bcc3b4b83a1359`
 
 ---
 
@@ -42,7 +46,7 @@ brew upgrade --cask macguardian-ai
    - **MCP & Agent Config Poisoning Scanner:** Audits Claude Desktop, Cursor, and Windsurf MCP JSON configs for hidden Unicode Tag prompt-smuggling (`U+E0001..U+E007F`), BiDi overrides, and shell backdoors targeting `~/.ssh` or `.env`.
    - **100% In-RAM ClickFix & Prompt-Injection Guard:** Inspects `NSPasteboard` changes purely in local RAM (0 bytes ever leave your Mac) for obfuscated `base64 -d | zsh` droppers and fake `osascript` password stealers.
    - **Persistent Attack Log (`attack_log.json`):** Deduplicated timeline with source process/path, mitigation status, and 1-click JSON forensics export.
-3. **Self-Learning Workload Profile & Zero-Telemetry Live Threat-Feed (`v1.2.4`):**
+3. **Self-Learning Workload Profile & Zero-Telemetry Live Threat-Feed (`v1.2.5`):**
    - Learns your personal Apple Silicon CPU/Wattage baseline (AC vs. Battery via EMA), prioritizes your favorite 1-click optimizations automatically, and remembers trusted Wi-Fi environments locally.
    - Syncs new ClickFix, MCP-poisoning, and exposed AI-port signatures via a static, zero-telemetry feed (`/api/v1/macguardian/threat-feed`) so defenses stay current without manual reinstalls.
 4. **Travel Hotspot Shield:**
@@ -55,9 +59,9 @@ brew upgrade --cask macguardian-ai
 ## Manual Download & Checksum Verification
 
 ```bash
-curl -LO https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/v1.2.4/MacGuardian-AI-1.2.4-macOS-arm64.zip
-shasum -a 256 MacGuardian-AI-1.2.4-macOS-arm64.zip
-# Expected: 1519a3133bc21ed99cead352a8bed663c60b1294a985c1e8bcf8d16cee3b3475
+curl -LO https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/v1.2.5/MacGuardian-AI-1.2.5-macOS-arm64.zip
+shasum -a 256 MacGuardian-AI-1.2.5-macOS-arm64.zip
+# Expected: 37c764c61decafc2506ed9dde1c855ada97441ea43f799cb59bcc3b4b83a1359
 ```
 
 ## Sister Utility in This Tap: DiskSlim AI (v1.2.1)
