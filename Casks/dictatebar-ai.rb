@@ -1,10 +1,10 @@
 cask "dictatebar-ai" do
-  version "1.3.0"
-  sha256 "0e11079c4736c27cddca6974c4141abd57cb26cdc06a65dd431b1b24ce301f67"
+  version "1.4.0"
+  sha256 "266ac9d5621141c320c44fd7b8898dc4e122ef92d842ccdda695d877a3e82faa"
 
   url "https://macguardian.baseguard402.xyz/dictatebar/DictateBar-AI-#{version}-macOS-arm64.zip"
   name "DictateBar AI"
-  desc "Dynamic-Island-Notch AI voice dictation, auto-app-context & Magic Edit for macOS"
+  desc "Dynamic-Island-Notch AI voice dictation & translation in 13 languages for macOS"
   homepage "https://macguardian.baseguard402.xyz/dictatebar"
 
   depends_on macos: ">= :sonoma"
