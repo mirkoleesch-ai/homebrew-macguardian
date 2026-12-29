@@ -1,6 +1,6 @@
 cask "dictatebar-ai" do
   version "1.4.0"
-  sha256 "266ac9d5621141c320c44fd7b8898dc4e122ef92d842ccdda695d877a3e82faa"
+  sha256 "2ffcaa2697cee44398b750720a32135cdee35a14cc815d9cd94a1152851e8cc1"
 
   url "https://macguardian.baseguard402.xyz/dictatebar/DictateBar-AI-#{version}-macOS-arm64.zip"
   name "DictateBar AI"
