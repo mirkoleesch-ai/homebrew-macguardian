@@ -1,6 +1,6 @@
 cask "diskslim-ai" do
   version "1.2.1"
-  sha256 "72c25114a9960bdb10cc3322a383fd1dea8405ba83ed3e0fa84226bcead95719"
+  sha256 "bc62232dc00f7d1bb99f6a1b4a90694737dc6e66223360a481cf408dd2ff6615"
 
   url "https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/diskslim-v#{version}/DiskSlim-AI-#{version}-macOS-arm64.zip"
   name "DiskSlim AI"
