@@ -1,10 +1,10 @@
 cask "diskslim-ai" do
-  version "1.2.1"
-  sha256 "bc62232dc00f7d1bb99f6a1b4a90694737dc6e66223360a481cf408dd2ff6615"
+  version "1.2.2"
+  sha256 "bae0a872886da3a1902cc5e1c2997ded9aa9a4bce9a0cda5ab958aae2bc28863"
 
   url "https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/diskslim-v#{version}/DiskSlim-AI-#{version}-macOS-arm64.zip"
   name "DiskSlim AI"
-  desc "Apple Silicon storage cleaner, AI model diet, MacGuardian USB co-pilot & file recovery"
+  desc "Apple Silicon storage cleaner, per-project Xcode & Ollama diet, MacGuardian USB co-pilot & file recovery"
   homepage "https://macguardian.baseguard402.xyz/diskslim"
 
   depends_on macos: ">= :sonoma"
