@@ -22,17 +22,25 @@
 
 ---
 
-## Install via Homebrew (1 Line)
+## Install via Homebrew (1 Line — All 4 Apple-Notarized macOS 14+ Apps)
 
 ```bash
+# 1. MacGuardian AI v1.2.5 (ClickFix Clipboard Guard, Local LLM Port Shield & Apple Silicon Watts/Temp):
 brew install --cask mirkoleesch-ai/macguardian/macguardian-ai
-# Sister app — DiskSlim AI v1.2.2 (Ollama/HF Model Diet, Per-Project Xcode & Safe Browser Cache Cleaner + File Recovery):
+
+# 2. DiskSlim AI v1.2.2 (Ollama/HF Manifest Diet, Per-Project Xcode Cleaner & Magic-Byte File Recovery):
 brew install --cask mirkoleesch-ai/macguardian/diskslim-ai
+
+# 3. DictateBar AI v1.4.0 (Dynamic-Notch Voice Dictation & Translation in 13 Languages, Hold Fn to Speak):
+brew install --cask mirkoleesch-ai/macguardian/dictatebar-ai
+
+# 4. ShrinkDrop Pro v1.3.0 (100% Offline Dynamic-Notch PDF, Image & Video Compressor + GPS/EXIF Stripper):
+brew install --cask mirkoleesch-ai/macguardian/shrinkdrop-pro
 ```
 
 To upgrade later:
 ```bash
-brew upgrade --cask macguardian-ai
+brew upgrade --cask macguardian-ai diskslim-ai dictatebar-ai shrinkdrop-pro
 ```
 
 ---
@@ -64,11 +72,24 @@ shasum -a 256 MacGuardian-AI-1.2.5-macOS-arm64.zip
 # Expected: bcb06205803930316f96f6462cb683a6afaa8336ec28e803e0317238b1bc4808
 ```
 
-## Sister Utility in This Tap: DiskSlim AI (v1.2.2)
+## Sister Utilities in This Tap (All Apple-Notarized, Native Swift/SwiftUI, Strict 100% Offline Mode)
 
-- **Website, 5-Day Free Trial & Lifetime Pro (`19 €` Cleaner / `34 €` Pro+ Recovery / `49 €` 2-App Mac Power-Suite for 3 Macs):** [https://macguardian.baseguard402.xyz/diskslim](https://macguardian.baseguard402.xyz/diskslim)
+### 2. DiskSlim AI (`v1.2.2`) — Local AI & Xcode Storage Cleaner + File Recovery
+- **Website & 5-Day Free Trial (`19 €` Cleaner / `34 €` Pro+ Recovery, `-20%` with `LAUNCH20`):** [https://macguardian.baseguard402.xyz/diskslim](https://macguardian.baseguard402.xyz/diskslim)
 - **Install:** `brew install --cask mirkoleesch-ai/macguardian/diskslim-ai`
 - **Features:** Reference-counts `~/.ollama/models/manifests` so active & shared layers remain untouched, expands Xcode `DerivedData/<Project-Hash>` per project (keeping active `<18h` builds warm), previews every exact file path before moving to Trash, clears browser caches without losing login cookies, pre-screens external USB/SSD drives with MacGuardian AI, and recovers deleted/corrupted `JPEG`/`PNG`/`PDF` streams via Magic-Bytes (`100% Trash-safe`, never `rm -rf`).
+
+### 3. DictateBar AI (`v1.4.0`) — Dynamic-Island-Notch Voice Dictation & 13-Language Translation
+- **Website & 15 Free Starter Dictations (`6.99 €`/mo or `49 €`/yr, `-20%` with `LAUNCH20`):** [https://macguardian.baseguard402.xyz/dictatebar](https://macguardian.baseguard402.xyz/dictatebar)
+- **Install:** `brew install --cask mirkoleesch-ai/macguardian/dictatebar-ai`
+- **Features:** Hold `Fn` (or `⌥ Space`) to speak and dictate 4× faster into Cursor, Slack, Mail, Notion, or Terminal. Features a native 60fps MacBook Dynamic-Island-Notch waveform HUD, auto-removal of filler words, Magic Edit selected text by voice, personal tech dictionary, and offline local Ollama or optional Gemini Cloud polish.
+
+### 4. ShrinkDrop Pro (`v1.3.0`) — 100% Offline Dynamic-Notch PDF, Image & Video Compressor
+- **Website & 5 Free Files (`19 €` Lifetime, `-20%` → `15.20 €` with `LAUNCH20`):** [https://macguardian.baseguard402.xyz/shrinkdrop](https://macguardian.baseguard402.xyz/shrinkdrop)
+- **Install:** `brew install --cask mirkoleesch-ai/macguardian/shrinkdrop-pro`
+- **Features:** Drag PDFs, PNG/JPEG/HEIC/WebP images, or MP4/MOV screen recordings into your MacBook Notch to shrink them by up to 85% locally via Apple VideoToolbox HEVC & Quartz PDF — 0 bytes ever uploaded to any cloud, plus 1-click GPS/EXIF metadata stripping.
+
+> **🔥 All-Access 4-App Mac Suite Bundle (3 Macs):** Unlock **MacGuardian AI Pro + DiskSlim AI Pro+ Recovery + ShrinkDrop Pro + DictateBar AI Pro** across up to 3 Macs at [https://macguardian.baseguard402.xyz/dictatebar](https://macguardian.baseguard402.xyz/dictatebar) (`55.20 €` with launch code `LAUNCH20`). Every app includes a **1-click Strict 100% Offline Mode** (`Little Snitch` / `LuLu` friendly, 0 outbound connections).
 
 ---
 
