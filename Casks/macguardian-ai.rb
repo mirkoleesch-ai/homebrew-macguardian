@@ -1,6 +1,6 @@
 cask "macguardian-ai" do
   version "1.2.5"
-  sha256 "eb142d3338c176dd15b1ae26a1257bb8657c60874b92133aa62f0a61535dc360"
+  sha256 "eb4cb00f9f576de5715689adff31b15c1368da471fa959b1347e4414309aab0b"
 
   url "https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/v#{version}/MacGuardian-AI-#{version}-macOS-arm64.zip"
   name "MacGuardian AI"

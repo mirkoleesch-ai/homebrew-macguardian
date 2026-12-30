@@ -18,7 +18,7 @@
 - **🔍 Free Client-Side MCP / Unicode (`U+E0001`) Browser Scanner (0 Bytes Uploaded):** [https://macguardian.baseguard402.xyz/#free-scanner](https://macguardian.baseguard402.xyz/#free-scanner)
 - **Website, Interactive Live Preview & Pro Checkout (`29 €` / `30 USDC` Lifetime):** [https://macguardian.baseguard402.xyz](https://macguardian.baseguard402.xyz)
 - **Latest Release:** [`v1.2.5` (`MacGuardian-AI-1.2.5-macOS-arm64.zip`)](https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/tag/v1.2.5)
-- **SHA-256 (`v1.2.5`):** `eb142d3338c176dd15b1ae26a1257bb8657c60874b92133aa62f0a61535dc360`
+- **SHA-256 (`v1.2.5`):** `eb4cb00f9f576de5715689adff31b15c1368da471fa959b1347e4414309aab0b`
 
 ---
 
@@ -61,7 +61,7 @@ brew upgrade --cask macguardian-ai
 ```bash
 curl -LO https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/v1.2.5/MacGuardian-AI-1.2.5-macOS-arm64.zip
 shasum -a 256 MacGuardian-AI-1.2.5-macOS-arm64.zip
-# Expected: eb142d3338c176dd15b1ae26a1257bb8657c60874b92133aa62f0a61535dc360
+# Expected: eb4cb00f9f576de5715689adff31b15c1368da471fa959b1347e4414309aab0b
 ```
 
 ## Sister Utility in This Tap: DiskSlim AI (v1.2.2)

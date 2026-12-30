@@ -1,6 +1,6 @@
 cask "shrinkdrop-pro" do
   version "1.3.0"
-  sha256 "df9159527e1f0a38810607b520eb44a5ad23aed68d4c0dbe73133fc253d24cec"
+  sha256 "90560dde83181a8eb3c708e5f318ba0857799a1e8cf20b3e4df98398a18b09ae"
 
   url "https://macguardian.baseguard402.xyz/shrinkdrop/ShrinkDrop-Pro-#{version}-macOS-arm64.zip"
   name "ShrinkDrop Pro"
