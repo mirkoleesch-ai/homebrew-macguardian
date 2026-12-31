@@ -43,6 +43,13 @@ To upgrade later:
 brew upgrade --cask macguardian-ai diskslim-ai dictatebar-ai shrinkdrop-pro
 ```
 
+### Free open-source CLI: `mcp-unicode-guard`
+Find invisible Unicode prompt injections (U+E0000 tag smuggling, BiDi, zero-width) and shell backdoors in MCP configs, Cursor rules and agent prompts — also as a GitHub Action. Source: [github.com/mirkoleesch-ai/mcp-unicode-guard](https://github.com/mirkoleesch-ai/mcp-unicode-guard)
+```bash
+brew install mirkoleesch-ai/macguardian/mcp-unicode-guard
+mcp-unicode-guard            # scans Claude Desktop, Claude Code, Cursor, Windsurf, VS Code, Gemini & Continue configs
+```
+
 ---
 
 ## What MacGuardian AI Does
