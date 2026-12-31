@@ -28,7 +28,7 @@
 # 1. MacGuardian AI v1.2.5 (ClickFix Clipboard Guard, Local LLM Port Shield & Apple Silicon Watts/Temp):
 brew install --cask mirkoleesch-ai/macguardian/macguardian-ai
 
-# 2. DiskSlim AI v1.2.2 (Ollama/HF Manifest Diet, Per-Project Xcode Cleaner & Magic-Byte File Recovery):
+# 2. DiskSlim AI v1.2.3 (Ollama/HF Manifest Diet, Per-Project Xcode Cleaner & Magic-Byte File Recovery):
 brew install --cask mirkoleesch-ai/macguardian/diskslim-ai
 
 # 3. DictateBar AI v1.4.0 (Dynamic-Notch Voice Dictation & Translation in 13 Languages, Hold Fn to Speak):
@@ -81,7 +81,7 @@ shasum -a 256 MacGuardian-AI-1.2.5-macOS-arm64.zip
 
 ## Sister Utilities in This Tap (All Apple-Notarized, Native Swift/SwiftUI, Strict 100% Offline Mode)
 
-### 2. DiskSlim AI (`v1.2.2`) — Local AI & Xcode Storage Cleaner + File Recovery
+### 2. DiskSlim AI (`v1.2.3`) — Local AI & Xcode Storage Cleaner + File Recovery
 - **Website & 5-Day Free Trial (`19 €` Cleaner / `34 €` Pro+ Recovery, `-20%` with `LAUNCH20`):** [https://macguardian.baseguard402.xyz/diskslim](https://macguardian.baseguard402.xyz/diskslim)
 - **Install:** `brew install --cask mirkoleesch-ai/macguardian/diskslim-ai`
 - **Features:** Reference-counts `~/.ollama/models/manifests` so active & shared layers remain untouched, expands Xcode `DerivedData/<Project-Hash>` per project (keeping active `<18h` builds warm), previews every exact file path before moving to Trash, clears browser caches without losing login cookies, pre-screens external USB/SSD drives with MacGuardian AI, and recovers deleted/corrupted `JPEG`/`PNG`/`PDF` streams via Magic-Bytes (`100% Trash-safe`, never `rm -rf`).
