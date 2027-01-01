@@ -1,6 +1,6 @@
 cask "macguardian-ai" do
-  version "1.2.5"
-  sha256 "bcb06205803930316f96f6462cb683a6afaa8336ec28e803e0317238b1bc4808"
+  version "1.3.0"
+  sha256 "db58d959165d5d3c1d097c3dcabafb4ea281d4588eb5041916aa36765b2d4480"
 
   url "https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/v#{version}/MacGuardian-AI-#{version}-macOS-arm64.zip"
   name "MacGuardian AI"
@@ -12,10 +12,6 @@ cask "macguardian-ai" do
 
   app "MacGuardian AI.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/MacGuardian AI.app"]
-  end
 
   zap trash: [
     "~/Library/Application Support/MacGuardianAI",
