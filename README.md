@@ -31,7 +31,7 @@ brew install --cask mirkoleesch-ai/macguardian/macguardian-ai
 # 2. DiskSlim AI v1.2.4 (Ollama/HF Manifest Diet, Per-Project Xcode Cleaner & Magic-Byte File Recovery):
 brew install --cask mirkoleesch-ai/macguardian/diskslim-ai
 
-# 3. DictateBar AI v1.4.2 (Voice Dictation in 13 Languages, Hold Fn to Speak):
+# 3. DictateBar AI v1.4.3 (Voice Dictation in 13 Languages, Hold Fn to Speak):
 brew install --cask mirkoleesch-ai/macguardian/dictatebar-ai
 
 # 4. ShrinkDrop Pro v1.3.1 (100% Offline Dynamic-Notch PDF, Image & Video Compressor + GPS/EXIF Stripper):
@@ -86,7 +86,7 @@ shasum -a 256 MacGuardian-AI-1.3.0-macOS-arm64.zip
 - **Install:** `brew install --cask mirkoleesch-ai/macguardian/diskslim-ai`
 - **Features:** Reference-counts `~/.ollama/models/manifests` so active & shared layers remain untouched, expands Xcode `DerivedData/<Project-Hash>` per project (keeping active `<18h` builds warm), previews every exact file path before moving to Trash, clears browser caches without losing login cookies, pre-screens external USB/SSD drives with MacGuardian AI, and recovers deleted/corrupted `JPEG`/`PNG`/`PDF` streams via Magic-Bytes (`100% Trash-safe`, never `rm -rf`).
 
-### 3. DictateBar AI (`v1.4.2`) — Voice Dictation in 13 Languages
+### 3. DictateBar AI (`v1.4.3`) — Voice Dictation in 13 Languages
 - **Website & 15 Free Starter Dictations (`7.90 €`/mo or `59 €`/yr, `-20%` with `LAUNCH20`):** [https://macguardian.baseguard402.xyz/dictatebar](https://macguardian.baseguard402.xyz/dictatebar)
 - **Install:** `brew install --cask mirkoleesch-ai/macguardian/dictatebar-ai`
 - **Features:** Hold `Fn` (or `⌥ Space`) to speak and dictate 4× faster into Cursor, Slack, Mail, Notion, or Terminal. Features a native 60fps MacBook Dynamic-Island-Notch waveform HUD, auto-removal of filler words, Magic Edit selected text by voice, personal tech dictionary, and offline local Ollama or optional Gemini Cloud polish. Strict Offline Mode transcribes on your Mac only and tells you if a language is not installed.
