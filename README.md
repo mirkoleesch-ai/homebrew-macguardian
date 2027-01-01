@@ -28,13 +28,13 @@
 # 1. MacGuardian AI v1.3.0 (ClickFix Clipboard Guard, Local LLM Port Shield & Apple Silicon Watts/Temp):
 brew install --cask mirkoleesch-ai/macguardian/macguardian-ai
 
-# 2. DiskSlim AI v1.2.3 (Ollama/HF Manifest Diet, Per-Project Xcode Cleaner & Magic-Byte File Recovery):
+# 2. DiskSlim AI v1.2.4 (Ollama/HF Manifest Diet, Per-Project Xcode Cleaner & Magic-Byte File Recovery):
 brew install --cask mirkoleesch-ai/macguardian/diskslim-ai
 
-# 3. DictateBar AI v1.4.0 (Dynamic-Notch Voice Dictation & Translation in 13 Languages, Hold Fn to Speak):
+# 3. DictateBar AI v1.4.1 (Dynamic-Notch Voice Dictation & Translation in 13 Languages, Hold Fn to Speak):
 brew install --cask mirkoleesch-ai/macguardian/dictatebar-ai
 
-# 4. ShrinkDrop Pro v1.3.0 (100% Offline Dynamic-Notch PDF, Image & Video Compressor + GPS/EXIF Stripper):
+# 4. ShrinkDrop Pro v1.3.1 (100% Offline Dynamic-Notch PDF, Image & Video Compressor + GPS/EXIF Stripper):
 brew install --cask mirkoleesch-ai/macguardian/shrinkdrop-pro
 ```
 
@@ -81,17 +81,17 @@ shasum -a 256 MacGuardian-AI-1.3.0-macOS-arm64.zip
 
 ## Sister Utilities in This Tap (All Apple-Notarized, Native Swift/SwiftUI, Strict 100% Offline Mode)
 
-### 2. DiskSlim AI (`v1.2.3`) — Local AI & Xcode Storage Cleaner + File Recovery
+### 2. DiskSlim AI (`v1.2.4`) — Local AI & Xcode Storage Cleaner + File Recovery
 - **Website & 5-Day Free Trial (`19 €` Cleaner / `34 €` Pro+ Recovery, `-20%` with `LAUNCH20`):** [https://macguardian.baseguard402.xyz/diskslim](https://macguardian.baseguard402.xyz/diskslim)
 - **Install:** `brew install --cask mirkoleesch-ai/macguardian/diskslim-ai`
 - **Features:** Reference-counts `~/.ollama/models/manifests` so active & shared layers remain untouched, expands Xcode `DerivedData/<Project-Hash>` per project (keeping active `<18h` builds warm), previews every exact file path before moving to Trash, clears browser caches without losing login cookies, pre-screens external USB/SSD drives with MacGuardian AI, and recovers deleted/corrupted `JPEG`/`PNG`/`PDF` streams via Magic-Bytes (`100% Trash-safe`, never `rm -rf`).
 
-### 3. DictateBar AI (`v1.4.0`) — Dynamic-Island-Notch Voice Dictation & 13-Language Translation
+### 3. DictateBar AI (`v1.4.1`) — Dynamic-Island-Notch Voice Dictation & 13-Language Translation
 - **Website & 15 Free Starter Dictations (`6.99 €`/mo or `49 €`/yr, `-20%` with `LAUNCH20`):** [https://macguardian.baseguard402.xyz/dictatebar](https://macguardian.baseguard402.xyz/dictatebar)
 - **Install:** `brew install --cask mirkoleesch-ai/macguardian/dictatebar-ai`
-- **Features:** Hold `Fn` (or `⌥ Space`) to speak and dictate 4× faster into Cursor, Slack, Mail, Notion, or Terminal. Features a native 60fps MacBook Dynamic-Island-Notch waveform HUD, auto-removal of filler words, Magic Edit selected text by voice, personal tech dictionary, and offline local Ollama or optional Gemini Cloud polish.
+- **Features:** Hold `Fn` (or `⌥ Space`) to speak and dictate 4× faster into Cursor, Slack, Mail, Notion, or Terminal. Features a native 60fps MacBook Dynamic-Island-Notch waveform HUD, auto-removal of filler words, Magic Edit selected text by voice, personal tech dictionary, and offline local Ollama or optional Gemini Cloud polish. Strict Offline Mode transcribes on your Mac only and tells you if a language is not installed.
 
-### 4. ShrinkDrop Pro (`v1.3.0`) — 100% Offline Dynamic-Notch PDF, Image & Video Compressor
+### 4. ShrinkDrop Pro (`v1.3.1`) — 100% Offline Dynamic-Notch PDF, Image & Video Compressor
 - **Website & 5 Free Files (`19 €` Lifetime, `-20%` → `15.20 €` with `LAUNCH20`):** [https://macguardian.baseguard402.xyz/shrinkdrop](https://macguardian.baseguard402.xyz/shrinkdrop)
 - **Install:** `brew install --cask mirkoleesch-ai/macguardian/shrinkdrop-pro`
 - **Features:** Drag PDFs, PNG/JPEG/HEIC/WebP images, or MP4/MOV screen recordings into your MacBook Notch to shrink them by up to 85% locally via Apple VideoToolbox HEVC & Quartz PDF — 0 bytes ever uploaded to any cloud, plus 1-click GPS/EXIF metadata stripping.

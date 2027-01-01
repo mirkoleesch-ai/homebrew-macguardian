@@ -1,6 +1,6 @@
 cask "diskslim-ai" do
-  version "1.2.3"
-  sha256 "816e44127f8aebc8cc5abd50b670c27ff680c198d51780d9358bf35e416f28a7"
+  version "1.2.4"
+  sha256 "4dd84a5788cf73d0eb6b2e05ac967c41d255efc860d5d1ea4ba9720efd79a8a1"
 
   url "https://github.com/mirkoleesch-ai/homebrew-macguardian/releases/download/diskslim-v#{version}/DiskSlim-AI-#{version}-macOS-arm64.zip"
   name "DiskSlim AI"
@@ -11,11 +11,6 @@ cask "diskslim-ai" do
   depends_on arch: :arm64
 
   app "DiskSlim AI.app"
-
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/DiskSlim AI.app"]
-  end
 
   zap trash: [
     "~/Library/Application Support/DiskSlimAI",
